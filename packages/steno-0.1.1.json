@@ -5,13 +5,13 @@
       "id": "steno",
       "name": "Sténo",
       "description": "Browse, search and read your Sténo meetings, start or stop listening, and copy a ready-made request for your agent.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "repository": "https://github.com/GetSteno/steno-cadencr",
       "license": "MIT",
       "api_version": 1,
       "distribution": {
-        "archive": "https://github.com/GetSteno/steno-cadencr/releases/download/v0.1.0/tab.tar.gz",
-        "sha256": "336bc8a0bf3b224dc632735681961d3b3de16b2a6d41d0116e5a2cd24e2bc685"
+        "archive": "https://github.com/GetSteno/steno-cadencr/releases/download/v0.1.1/tab.tar.gz",
+        "sha256": "f39b0dba7e5392d175ee340f4a892c567f497cb86090a2257055e8d1902f4b87"
       }
     },
     "host": {
